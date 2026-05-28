@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pypi-redirect-server"
+version = "0.1.0"
+description = "A small self-hosted PyPI simple-index server that serves local packages and redirects cache misses upstream."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+  { name = "GGN_2015" }
+]
+keywords = ["pypi", "pip", "package-index", "simple-api", "proxy"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Internet :: WWW/HTTP :: HTTP Servers",
+  "Topic :: Software Development :: Libraries :: Python Modules"
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/GGN-2015/pypi_redirect_server"
+Issues = "https://github.com/GGN-2015/pypi_redirect_server/issues"
+
+[project.scripts]
+pypi-redirect-server = "pypi_redirect_server.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
